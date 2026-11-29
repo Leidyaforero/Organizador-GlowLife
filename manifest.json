@@ -29,5 +29,20 @@
       "type": "image/png",
       "purpose": "maskable"
     }
+  ],
+  "shortcuts": [
+    {
+      "name": "Hablar con tu asistente",
+      "short_name": "Hablar",
+      "description": "Abre el asistente escuchando lo que necesitas",
+      "url": "./index.html?voz=1",
+      "icons": [
+        {
+          "src": "icons/icono-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }
