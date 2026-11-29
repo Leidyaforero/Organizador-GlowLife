@@ -160,3 +160,69 @@ label{display:grid;gap:4px;font:600 12px var(--fb);color:var(--mu)}.f2{display:g
 
 /* 13 · AJUSTES DE AUDITORÍA: columnas que pueden encogerse en pantallas de 320 px */
 .sb{grid-template-columns:minmax(0,1fr)}.f2{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}input,select,textarea{min-width:0}
+
+/* 14 · DICTADO POR VOZ */
+#gmic.rec{background:var(--bad);color:#fff;border-color:var(--bad);animation:micp 1.2s ease-in-out infinite}@keyframes micp{50%{box-shadow:0 0 0 8px rgba(201,42,99,.18)}}
+
+/* 15 · COLORES PASTEL POR SECCIÓN: cada módulo tiene su color; textos y botones en el tono fuerte para que se lean */
+:root{
+--tk:#A9C8F5;--tk-s:#EDF4FE;--tk-l:#D5E5FB;--tk-b:#C4DAF9;--tk-d:#2C67AD;--tk-g:#3B78BE;
+--mt:#F4A6C1;--mt-s:#FDEEF4;--mt-l:#FAD5E2;--mt-b:#F8C3D5;--mt-d:#B0336A;--mt-g:#C34A7D;
+--hb:#A8DFC2;--hb-s:#EBF8F1;--hb-l:#D4EFE1;--hb-b:#C3E9D5;--hb-d:#1B744E;--hb-g:#28865D;
+--cal:#9EDBD4;--cal-s:#E9F7F5;--cal-l:#CFEDE9;--cal-b:#BCE6E1;--cal-d:#176F69;--cal-g:#24837C;
+--fin:#F9C49A;--fin-s:#FEF2E8;--fin-l:#FCE2CD;--fin-b:#FBD6B9;--fin-d:#A04E1B;--fin-g:#B4602A;
+--nt:#F3DC8E;--nt-s:#FDF8E6;--nt-l:#FAEEC7;--nt-b:#F7E7B1;--nt-d:#7E6008;--nt-g:#91700B;
+--in:#C8B3F0;--in-s:#F4EFFD;--in-l:#E5DAF8;--in-b:#DACBF5;--in-d:#6E43BD;--in-g:#8158CC;
+--pg:#F7B4A3;--pg-s:#FEF0EC;--pg-l:#FCDBD2;--pg-b:#FACCC0;--pg-d:#AA432C;--pg-g:#BD563E;
+--t-ev:var(--cal);--t-tk:var(--tk);--t-rm:var(--nt);--t-fc:var(--in);--t-hb:var(--hb)}
+body[data-mod=life],.wg[data-w=tasks]{--pri:var(--tk-d);--vio:var(--tk-g);--sec:var(--tk);--well:var(--tk-s);--lav:var(--tk-l);--bd:var(--tk-b);--g:linear-gradient(135deg,var(--tk-d),var(--tk-g));--mod:var(--tk)}
+[data-theme=dark] body[data-mod=life],[data-theme=dark] .wg[data-w=tasks]{--pri:var(--tk);--sec:rgba(169,200,245,.55);--well:rgba(169,200,245,.10);--lav:rgba(169,200,245,.20);--bd:rgba(169,200,245,.28)}
+body[data-mod=life]{background:radial-gradient(60rem 30rem at 100% 100%,rgba(169,200,245,.30),transparent 60%),radial-gradient(40rem 20rem at 0% 0%,rgba(169,200,245,.16),transparent 60%),var(--bg)}
+.wg[data-w=tasks]{border-top:4px solid var(--tk)}
+.tabbar button[data-t=life] svg,.snav button[data-t=life]:not(.on) svg{color:var(--tk-d)}
+[data-theme=dark] .tabbar button[data-t=life] svg,[data-theme=dark] .snav button[data-t=life]:not(.on) svg{color:var(--tk)}
+body[data-mod=goals],.wg[data-w=goals]{--pri:var(--mt-d);--vio:var(--mt-g);--sec:var(--mt);--well:var(--mt-s);--lav:var(--mt-l);--bd:var(--mt-b);--g:linear-gradient(135deg,var(--mt-d),var(--mt-g));--mod:var(--mt)}
+[data-theme=dark] body[data-mod=goals],[data-theme=dark] .wg[data-w=goals]{--pri:var(--mt);--sec:rgba(244,166,193,.55);--well:rgba(244,166,193,.10);--lav:rgba(244,166,193,.20);--bd:rgba(244,166,193,.28)}
+body[data-mod=goals]{background:radial-gradient(60rem 30rem at 100% 100%,rgba(244,166,193,.30),transparent 60%),radial-gradient(40rem 20rem at 0% 0%,rgba(244,166,193,.16),transparent 60%),var(--bg)}
+.wg[data-w=goals]{border-top:4px solid var(--mt)}
+.tabbar button[data-t=goals] svg,.snav button[data-t=goals]:not(.on) svg{color:var(--mt-d)}
+[data-theme=dark] .tabbar button[data-t=goals] svg,[data-theme=dark] .snav button[data-t=goals]:not(.on) svg{color:var(--mt)}
+body[data-mod=well],.wg[data-w=habits],.wg[data-w=routines]{--pri:var(--hb-d);--vio:var(--hb-g);--sec:var(--hb);--well:var(--hb-s);--lav:var(--hb-l);--bd:var(--hb-b);--g:linear-gradient(135deg,var(--hb-d),var(--hb-g));--mod:var(--hb)}
+[data-theme=dark] body[data-mod=well],[data-theme=dark] .wg[data-w=habits],[data-theme=dark] .wg[data-w=routines]{--pri:var(--hb);--sec:rgba(168,223,194,.55);--well:rgba(168,223,194,.10);--lav:rgba(168,223,194,.20);--bd:rgba(168,223,194,.28)}
+body[data-mod=well]{background:radial-gradient(60rem 30rem at 100% 100%,rgba(168,223,194,.30),transparent 60%),radial-gradient(40rem 20rem at 0% 0%,rgba(168,223,194,.16),transparent 60%),var(--bg)}
+.wg[data-w=habits],.wg[data-w=routines]{border-top:4px solid var(--hb)}
+.tabbar button[data-t=well] svg,.snav button[data-t=well]:not(.on) svg{color:var(--hb-d)}
+[data-theme=dark] .tabbar button[data-t=well] svg,[data-theme=dark] .snav button[data-t=well]:not(.on) svg{color:var(--hb)}
+body[data-mod=cal],.wg[data-w=agenda],.wg[data-w=upcoming]{--pri:var(--cal-d);--vio:var(--cal-g);--sec:var(--cal);--well:var(--cal-s);--lav:var(--cal-l);--bd:var(--cal-b);--g:linear-gradient(135deg,var(--cal-d),var(--cal-g));--mod:var(--cal)}
+[data-theme=dark] body[data-mod=cal],[data-theme=dark] .wg[data-w=agenda],[data-theme=dark] .wg[data-w=upcoming]{--pri:var(--cal);--sec:rgba(158,219,212,.55);--well:rgba(158,219,212,.10);--lav:rgba(158,219,212,.20);--bd:rgba(158,219,212,.28)}
+body[data-mod=cal]{background:radial-gradient(60rem 30rem at 100% 100%,rgba(158,219,212,.30),transparent 60%),radial-gradient(40rem 20rem at 0% 0%,rgba(158,219,212,.16),transparent 60%),var(--bg)}
+.wg[data-w=agenda],.wg[data-w=upcoming]{border-top:4px solid var(--cal)}
+.tabbar button[data-t=cal] svg,.snav button[data-t=cal]:not(.on) svg{color:var(--cal-d)}
+[data-theme=dark] .tabbar button[data-t=cal] svg,[data-theme=dark] .snav button[data-t=cal]:not(.on) svg{color:var(--cal)}
+body[data-mod=fin],.wg[data-w=finance]{--pri:var(--fin-d);--vio:var(--fin-g);--sec:var(--fin);--well:var(--fin-s);--lav:var(--fin-l);--bd:var(--fin-b);--g:linear-gradient(135deg,var(--fin-d),var(--fin-g));--mod:var(--fin)}
+[data-theme=dark] body[data-mod=fin],[data-theme=dark] .wg[data-w=finance]{--pri:var(--fin);--sec:rgba(249,196,154,.55);--well:rgba(249,196,154,.10);--lav:rgba(249,196,154,.20);--bd:rgba(249,196,154,.28)}
+body[data-mod=fin]{background:radial-gradient(60rem 30rem at 100% 100%,rgba(249,196,154,.30),transparent 60%),radial-gradient(40rem 20rem at 0% 0%,rgba(249,196,154,.16),transparent 60%),var(--bg)}
+.wg[data-w=finance]{border-top:4px solid var(--fin)}
+.tabbar button[data-t=fin] svg,.snav button[data-t=fin]:not(.on) svg{color:var(--fin-d)}
+[data-theme=dark] .tabbar button[data-t=fin] svg,[data-theme=dark] .snav button[data-t=fin]:not(.on) svg{color:var(--fin)}
+body[data-mod=notes],.wg[data-w=rems]{--pri:var(--nt-d);--vio:var(--nt-g);--sec:var(--nt);--well:var(--nt-s);--lav:var(--nt-l);--bd:var(--nt-b);--g:linear-gradient(135deg,var(--nt-d),var(--nt-g));--mod:var(--nt)}
+[data-theme=dark] body[data-mod=notes],[data-theme=dark] .wg[data-w=rems]{--pri:var(--nt);--sec:rgba(243,220,142,.55);--well:rgba(243,220,142,.10);--lav:rgba(243,220,142,.20);--bd:rgba(243,220,142,.28)}
+body[data-mod=notes]{background:radial-gradient(60rem 30rem at 100% 100%,rgba(243,220,142,.30),transparent 60%),radial-gradient(40rem 20rem at 0% 0%,rgba(243,220,142,.16),transparent 60%),var(--bg)}
+.wg[data-w=rems]{border-top:4px solid var(--nt)}
+.tabbar button[data-t=notes] svg,.snav button[data-t=notes]:not(.on) svg{color:var(--nt-d)}
+[data-theme=dark] .tabbar button[data-t=notes] svg,[data-theme=dark] .snav button[data-t=notes]:not(.on) svg{color:var(--nt)}
+body[data-mod=insp],.wg[data-w=quote]{--pri:var(--in-d);--vio:var(--in-g);--sec:var(--in);--well:var(--in-s);--lav:var(--in-l);--bd:var(--in-b);--g:linear-gradient(135deg,var(--in-d),var(--in-g));--mod:var(--in)}
+[data-theme=dark] body[data-mod=insp],[data-theme=dark] .wg[data-w=quote]{--pri:var(--in);--sec:rgba(200,179,240,.55);--well:rgba(200,179,240,.10);--lav:rgba(200,179,240,.20);--bd:rgba(200,179,240,.28)}
+body[data-mod=insp]{background:radial-gradient(60rem 30rem at 100% 100%,rgba(200,179,240,.30),transparent 60%),radial-gradient(40rem 20rem at 0% 0%,rgba(200,179,240,.16),transparent 60%),var(--bg)}
+.wg[data-w=quote]{border-top:4px solid var(--in)}
+.tabbar button[data-t=insp] svg,.snav button[data-t=insp]:not(.on) svg{color:var(--in-d)}
+[data-theme=dark] .tabbar button[data-t=insp] svg,[data-theme=dark] .snav button[data-t=insp]:not(.on) svg{color:var(--in)}
+body[data-mod=prog],.wg[data-w=progress],.wg[data-w=important]{--pri:var(--pg-d);--vio:var(--pg-g);--sec:var(--pg);--well:var(--pg-s);--lav:var(--pg-l);--bd:var(--pg-b);--g:linear-gradient(135deg,var(--pg-d),var(--pg-g));--mod:var(--pg)}
+[data-theme=dark] body[data-mod=prog],[data-theme=dark] .wg[data-w=progress],[data-theme=dark] .wg[data-w=important]{--pri:var(--pg);--sec:rgba(247,180,163,.55);--well:rgba(247,180,163,.10);--lav:rgba(247,180,163,.20);--bd:rgba(247,180,163,.28)}
+body[data-mod=prog]{background:radial-gradient(60rem 30rem at 100% 100%,rgba(247,180,163,.30),transparent 60%),radial-gradient(40rem 20rem at 0% 0%,rgba(247,180,163,.16),transparent 60%),var(--bg)}
+.wg[data-w=progress],.wg[data-w=important]{border-top:4px solid var(--pg)}
+.tabbar button[data-t=prog] svg,.snav button[data-t=prog]:not(.on) svg{color:var(--pg-d)}
+[data-theme=dark] .tabbar button[data-t=prog] svg,[data-theme=dark] .snav button[data-t=prog]:not(.on) svg{color:var(--pg)}
+.wg[data-w=glow]{border-top:4px solid var(--sec)}.tabbar button.on{background:var(--lav)}.tabbar button.on svg{color:var(--pri)}
+body[data-mod] .page h1,body[data-mod] .page h2{color:var(--pri)}.it{border-left-color:var(--sec)}
+body[data-mod] .page .hero h1{color:#fff}
