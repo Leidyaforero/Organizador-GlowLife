@@ -1,4 +1,4 @@
-const CACHE_NAME = 'glowlife-v14';
+const CACHE_NAME = 'glowlife-v15';
 
 const APP_FILES = [
   './',
@@ -75,5 +75,19 @@ self.addEventListener('fetch', event => {
         return Response.error();
       }
     })()
+  );
+});
+
+// Al tocar una notificación: enfocar la app si está abierta o abrirla
+self.addEventListener('notificationclick', event => {
+  event.notification.close();
+  const url = new URL((event.notification.data && event.notification.data.url) || './index.html', self.registration.scope).href;
+  event.waitUntil(
+    clients.matchAll({ type: 'window', includeUncontrolled: true }).then(list => {
+      for (const c of list) {
+        if (c.url.startsWith(self.registration.scope) && 'focus' in c) return c.focus();
+      }
+      return clients.openWindow(url);
+    })
   );
 });
