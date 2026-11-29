@@ -226,3 +226,8 @@ body[data-mod=prog]{background:radial-gradient(60rem 30rem at 100% 100%,rgba(247
 .wg[data-w=glow]{border-top:4px solid var(--sec)}.tabbar button.on{background:var(--lav)}.tabbar button.on svg{color:var(--pri)}
 body[data-mod] .page h1,body[data-mod] .page h2{color:var(--pri)}.it{border-left-color:var(--sec)}
 body[data-mod] .page .hero h1{color:#fff}
+
+/* 16 · ACTIVACIÓN POR VOZ: aviso visible mientras el micrófono escucha */
+#wkb{position:fixed;top:calc(8px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:6px;padding:6px 12px;border-radius:99px;border:1px solid var(--bd);background:var(--card);color:var(--mu);font:600 12px var(--fb);box-shadow:var(--sh);cursor:pointer;max-width:calc(100% - 140px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#wkb.on{color:#fff;background:var(--bad);border-color:var(--bad)}#wkb.on svg{animation:micp 1.6s ease-in-out infinite}
+@media(min-width:900px){#wkb{top:18px}}
