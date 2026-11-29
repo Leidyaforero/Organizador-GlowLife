@@ -1,4 +1,4 @@
-const CACHE_NAME = 'glowlife-v15';
+const CACHE_NAME = 'glowlife-v16';
 
 const APP_FILES = [
   './',
